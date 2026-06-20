@@ -1,0 +1,14 @@
+{
+  "threshold": 3,
+  "ripe": {
+    "Visual-Design": {
+      "count": 10,
+      "level": 3,
+      "next": 12
+    }
+  },
+  "all_counts": {
+    "Data-Analysis": 1,
+    "Visual-Design": 10
+  }
+}

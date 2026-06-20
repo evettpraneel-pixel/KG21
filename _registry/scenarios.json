@@ -1,0 +1,45 @@
+{
+  "封面设计": {
+    "desc": "做带货封面、信息流广告图、直播间贴片",
+    "知识": [
+      "10_KNOWLEDGE/七大感染力配色方案速查手册.md",
+      "10_KNOWLEDGE/八种产品海报设计套路.md",
+      "10_KNOWLEDGE/排版八原则完整手册.md",
+      "10_KNOWLEDGE/VI设计清单.md"
+    ],
+    "SOP": [
+      "20_SKILLS/电商视觉设计全流程SOP-v3.md"
+    ],
+    "Style": [
+      "30_RESOURCES/scout/STYLE-GUIDE-v3.md"
+    ],
+    "素材": [
+      "30_RESOURCES/scout/视觉素材索引.md",
+      "30_RESOURCES/scout/palette_colors/"
+    ]
+  },
+  "AI产品出图": {
+    "desc": "AI生成产品视觉、Prompt参考",
+    "知识": [
+      "10_KNOWLEDGE/产品图撕纸艺术包装.md",
+      "10_KNOWLEDGE/产品与原料结合摄影.md"
+    ],
+    "SOP": [],
+    "Style": [
+      "30_RESOURCES/scout/STYLE-GUIDE-v3.md"
+    ],
+    "素材": [
+      "30_RESOURCES/scout/视觉素材索引.md",
+      "30_RESOURCES/scout/palette_colors/"
+    ]
+  },
+  "AI工具": {
+    "desc": "电商效率工具选型、自动化需求",
+    "知识": [
+      "10_KNOWLEDGE/GitHub六个AI工具.md"
+    ],
+    "SOP": [],
+    "Style": [],
+    "素材": []
+  }
+}

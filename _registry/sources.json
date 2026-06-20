@@ -1,0 +1,36 @@
+{
+  "Douyin": {
+    "count": 1,
+    "ids": [
+      "10_KNOWLEDGE/GitHub六个AI工具"
+    ]
+  },
+  "Web": {
+    "count": 5,
+    "ids": [
+      "10_KNOWLEDGE/VI设计清单",
+      "10_KNOWLEDGE/vlog-cover-6-traits-high-ctr",
+      "10_KNOWLEDGE/xiaohongshu-cover-ai-prompt-framework",
+      "10_KNOWLEDGE/产品与原料结合摄影",
+      "10_KNOWLEDGE/产品图撕纸艺术包装"
+    ]
+  },
+  "WeChat": {
+    "count": 3,
+    "ids": [
+      "10_KNOWLEDGE/七大感染力配色方案速查手册",
+      "10_KNOWLEDGE/八种产品海报设计套路",
+      "10_KNOWLEDGE/排版八原则完整手册"
+    ]
+  },
+  "Internal": {
+    "count": 5,
+    "ids": [
+      "20_SKILLS/平面设计全流程SOP-v2",
+      "20_SKILLS/电商视觉设计全流程SOP-v3",
+      "30_RESOURCES/scout/STYLE-GUIDE-v2",
+      "30_RESOURCES/scout/STYLE-GUIDE-v3",
+      "30_RESOURCES/scout/视觉素材索引"
+    ]
+  }
+}

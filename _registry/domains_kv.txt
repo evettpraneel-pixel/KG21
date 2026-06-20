@@ -1,0 +1,11 @@
+Live-Streaming: 直播带货
+Product-Selection: 选品
+Short-Video: 短视频
+Traffic-Feeding: 投流
+Supply-Chain: 供应链
+Data-Analysis: 数据分析
+Platform-Rules: 平台规则
+Pitch-Scripts: 话术
+Private-Domain: 私域
+After-Sales: 售后
+Visual-Design: 平面设计

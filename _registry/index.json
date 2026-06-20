@@ -1,0 +1,268 @@
+{
+  "10_KNOWLEDGE/GitHub六个AI工具": {
+    "abs_path": "E:\\10 second-brain\\10_KNOWLEDGE\\GitHub六个AI工具.md",
+    "mtime": 1781879206.4231622,
+    "frontmatter": {
+      "type": "knowledge",
+      "status": "shipped",
+      "source": "Douyin",
+      "domain": "Data-Analysis",
+      "title": "GitHub 上杀疯了的 6 个 AI 自动化工具",
+      "summary": "📌 6 个开源工具选型指南 · 电商效率自动化 · 3 秒看懂该学哪个",
+      "form": "article",
+      "suggestion": "建议入库作为AI效率工具参考",
+      "suggestion_action": "ship",
+      "rejected_reason": "",
+      "actionable_tip": "适合: 电商效率工具选型 | 搭配: Hermes + 飞书网关 | 时机: 需要自动化某个重复工作时先查此表",
+      "confidence": "medium",
+      "created": "2026-06-19"
+    }
+  },
+  "10_KNOWLEDGE/VI设计清单": {
+    "abs_path": "E:\\10 second-brain\\10_KNOWLEDGE\\VI设计清单.md",
+    "mtime": 1781879322.6107771,
+    "frontmatter": {
+      "type": "knowledge",
+      "status": "shipped",
+      "source": "Web",
+      "domain": "Visual-Design",
+      "title": "完整VI设计清单 Visual Identity System",
+      "summary": "📌 品牌视觉体系从 0 到 1 的 5 模块路线图",
+      "form": "snippet",
+      "suggestion": "建议入库作为品牌视觉搭建参考",
+      "suggestion_action": "ship",
+      "rejected_reason": "",
+      "actionable_tip": "适合: 品牌从0到1搭建视觉体系 | 搭配: 配色速查 + Style Guide | 时机: 品牌视觉升级/新品牌启动时",
+      "confidence": "medium",
+      "created": "2026-06-19"
+    }
+  },
+  "10_KNOWLEDGE/vlog-cover-6-traits-high-ctr": {
+    "abs_path": "E:\\10 second-brain\\10_KNOWLEDGE\\vlog-cover-6-traits-high-ctr.md",
+    "mtime": 1781879206.4231622,
+    "frontmatter": {
+      "type": "knowledge",
+      "status": "reviewing",
+      "source": "Web",
+      "domain": "",
+      "title": "高点击率 vlog 封面的 6 个共同特征",
+      "summary": "📌 从 100 张爆款 vlog 封面中提炼的 6 个视觉共性特征：手写风文字、颜色鲜艳、标题简短直接、放大情绪、拼贴风格、三拼图风格。可作为 vlog 封面设计自检清单。",
+      "form": "snippet",
+      "suggestion": "6点特征可作为vlog封面自检清单，建议与AI提示词框架合并或独立入库。",
+      "suggestion_action": "ship",
+      "rejected_reason": "",
+      "actionable_tip": "适合: vlog封面·日常记录·学习vlog | 搭配: + AI封面提示词框架 + 封面构图速查 | 时机: 设计新vlog封面模板时",
+      "confidence": "low",
+      "created": ""
+    }
+  },
+  "10_KNOWLEDGE/xiaohongshu-cover-ai-prompt-framework": {
+    "abs_path": "E:\\10 second-brain\\10_KNOWLEDGE\\xiaohongshu-cover-ai-prompt-framework.md",
+    "mtime": 1781879206.4241621,
+    "frontmatter": {
+      "type": "knowledge",
+      "status": "reviewing",
+      "source": "Web",
+      "domain": "",
+      "title": "小红书爆款封面 AI 提示词框架",
+      "summary": "📌 一套结构化 AI 封面生成提示词框架，核心思路不是在照片上叠加模板海报，而是在保留原图真实生活感的基础上，强化人物主体、标题记忆点和涂鸦互动感。适用人物照、生活照、探店照、日常随拍、头像感照片。",
+      "form": "article",
+      "suggestion": "实战性极强，提示词7步公式可直接套用，建议入库。",
+      "suggestion_action": "ship",
+      "rejected_reason": "",
+      "actionable_tip": "适合: 人物照·探店·日常随拍·vlog封面 | 搭配: + 视觉风格指南 + 封面构图速查 | 时机: 批量生成小红书封面时",
+      "confidence": "low",
+      "created": ""
+    }
+  },
+  "10_KNOWLEDGE/七大感染力配色方案速查手册": {
+    "abs_path": "E:\\10 second-brain\\10_KNOWLEDGE\\七大感染力配色方案速查手册.md",
+    "mtime": 1781879312.2056088,
+    "frontmatter": {
+      "type": "knowledge",
+      "status": "shipped",
+      "source": "WeChat",
+      "domain": "Visual-Design",
+      "title": "七大感染力配色方案速查手册",
+      "summary": "📌 7 种高感染力配色，含精确色号与情感标签 · 覆盖 8 大品类封面选色",
+      "form": "article",
+      "suggestion": "建议入库作为带货视觉设计的核心参考手册",
+      "suggestion_action": "ship",
+      "rejected_reason": "",
+      "actionable_tip": "适合: 服饰·美妆·食品封面 | 搭配: 排版八原则 + 海报设计套路 | 时机: 每次做带货封面选色时",
+      "confidence": "medium",
+      "created": "2026-06-18"
+    }
+  },
+  "10_KNOWLEDGE/产品与原料结合摄影": {
+    "abs_path": "E:\\10 second-brain\\10_KNOWLEDGE\\产品与原料结合摄影.md",
+    "mtime": 1781879312.2056088,
+    "frontmatter": {
+      "type": "knowledge",
+      "status": "shipped",
+      "source": "Web",
+      "domain": "Visual-Design",
+      "title": "产品与原料结合的高级感摄影",
+      "summary": "📌 产品 + 原料同框 = 用材质对比替代纯色背景，低成本获得高级感",
+      "form": "article",
+      "suggestion": "建议与撕纸艺术包装合并为「产品摄影低成本出片」系列Style",
+      "suggestion_action": "merge",
+      "rejected_reason": "",
+      "actionable_tip": "适合: 食品·美妆产品图 | 搭配: 撕纸艺术 + 配色速查 + 排版原则 | 时机: 做新品主图或详情页时",
+      "confidence": "medium",
+      "created": "2026-06-19"
+    }
+  },
+  "10_KNOWLEDGE/产品图撕纸艺术包装": {
+    "abs_path": "E:\\10 second-brain\\10_KNOWLEDGE\\产品图撕纸艺术包装.md",
+    "mtime": 1781879312.2066112,
+    "frontmatter": {
+      "type": "knowledge",
+      "status": "shipped",
+      "source": "Web",
+      "domain": "Visual-Design",
+      "title": "产品图公式：撕纸艺术包装秒出片",
+      "summary": "📌 撕纸 + 卡纸 + 产品 = 最低成本的高质感产品图公式",
+      "form": "snippet",
+      "suggestion": "建议入库作为产品摄影低成本出片参考",
+      "suggestion_action": "ship",
+      "rejected_reason": "",
+      "actionable_tip": "适合: 小件产品·食品·化妆品主图 | 搭配: 产品与原料摄影 + VI设计清单 | 时机: 需要低成本快速出产品图时",
+      "confidence": "medium",
+      "created": "2026-06-19"
+    }
+  },
+  "10_KNOWLEDGE/八种产品海报设计套路": {
+    "abs_path": "E:\\10 second-brain\\10_KNOWLEDGE\\八种产品海报设计套路.md",
+    "mtime": 1781879312.2066112,
+    "frontmatter": {
+      "type": "knowledge",
+      "status": "shipped",
+      "source": "WeChat",
+      "domain": "Visual-Design",
+      "title": "八种产品海报设计套路",
+      "summary": "📌 8 种构图手法速查 · 一条产品选定一种套路 · 快速出图不纠结",
+      "form": "article",
+      "suggestion": "建议入库作为带货视觉设计的参考",
+      "suggestion_action": "ship",
+      "rejected_reason": "",
+      "actionable_tip": "适合: 产品海报·详情页主图 | 搭配: 配色速查 + 排版原则 | 时机: 做产品图时先选套路再构图",
+      "confidence": "medium",
+      "created": "2026-06-18"
+    }
+  },
+  "10_KNOWLEDGE/排版八原则完整手册": {
+    "abs_path": "E:\\10 second-brain\\10_KNOWLEDGE\\排版八原则完整手册.md",
+    "mtime": 1781879312.2076128,
+    "frontmatter": {
+      "type": "knowledge",
+      "status": "shipped",
+      "source": "WeChat",
+      "domain": "Visual-Design",
+      "title": "排版八原则完整手册",
+      "summary": "📌 8 条中英文排版规范 · 封面前逐条检查 · 从字体到换行全覆盖",
+      "form": "article",
+      "suggestion": "可作为 Short-Video 领域排版 Style Guide 的核心参考",
+      "suggestion_action": "ship",
+      "rejected_reason": "",
+      "actionable_tip": "适合: 封面·海报·信息卡排版 | 搭配: 配色速查 + 海报套路 | 时机: 完成构图后逐条检查",
+      "confidence": "medium",
+      "created": "2026-06-19"
+    }
+  },
+  "20_SKILLS/平面设计全流程SOP-v2": {
+    "abs_path": "E:\\10 second-brain\\20_SKILLS\\平面设计全流程SOP-v2.md",
+    "mtime": 1781879206.4257505,
+    "frontmatter": {
+      "type": "skill",
+      "status": "approved",
+      "source": "Internal",
+      "domain": "Visual-Design",
+      "title": "平面设计全流程 SOP v2",
+      "summary": "🔄 飞轮 v2 · 蒸馏自 6 张 Visual-Design 知识卡",
+      "form": "playbook",
+      "suggestion": "",
+      "suggestion_action": "",
+      "rejected_reason": "",
+      "actionable_tip": "",
+      "confidence": "high",
+      "created": "2026-06-19"
+    }
+  },
+  "20_SKILLS/电商视觉设计全流程SOP-v3": {
+    "abs_path": "E:\\10 second-brain\\20_SKILLS\\电商视觉设计全流程SOP-v3.md",
+    "mtime": 1781879312.2086124,
+    "frontmatter": {
+      "type": "skill",
+      "status": "shipped",
+      "source": "Internal",
+      "domain": "Visual-Design",
+      "title": "电商视觉设计全流程 SOP v3",
+      "summary": "飞轮 v3 · 8 张知识卡交叉蒸馏",
+      "form": "playbook",
+      "suggestion": "",
+      "suggestion_action": "",
+      "rejected_reason": "",
+      "actionable_tip": "",
+      "confidence": "high",
+      "created": "2026-06-19"
+    }
+  },
+  "30_RESOURCES/scout/STYLE-GUIDE-v2": {
+    "abs_path": "E:\\10 second-brain\\30_RESOURCES\\scout\\STYLE-GUIDE-v2.md",
+    "mtime": 1781879312.2086124,
+    "frontmatter": {
+      "type": "resource",
+      "status": "shipped",
+      "source": "Internal",
+      "domain": "Visual-Design",
+      "title": "平面设计 Style Guide v2",
+      "summary": "📦 Block · 视觉积木",
+      "form": "playbook",
+      "suggestion": "",
+      "suggestion_action": "",
+      "rejected_reason": "",
+      "actionable_tip": "",
+      "confidence": "high",
+      "created": "2026-06-19"
+    }
+  },
+  "30_RESOURCES/scout/STYLE-GUIDE-v3": {
+    "abs_path": "E:\\10 second-brain\\30_RESOURCES\\scout\\STYLE-GUIDE-v3.md",
+    "mtime": 1781879312.2086124,
+    "frontmatter": {
+      "type": "resource",
+      "status": "shipped",
+      "source": "Internal",
+      "domain": "Visual-Design",
+      "title": "平面设计 Style Guide v3",
+      "summary": "📦 Block · 视觉积木 v3",
+      "form": "playbook",
+      "suggestion": "",
+      "suggestion_action": "",
+      "rejected_reason": "",
+      "actionable_tip": "",
+      "confidence": "high",
+      "created": "2026-06-19"
+    }
+  },
+  "30_RESOURCES/scout/视觉素材索引": {
+    "abs_path": "E:\\10 second-brain\\30_RESOURCES\\scout\\视觉素材索引.md",
+    "mtime": 1781879206.4277034,
+    "frontmatter": {
+      "type": "resource",
+      "status": "shipped",
+      "source": "Internal",
+      "domain": "Visual-Design",
+      "title": "视觉素材索引",
+      "summary": "GLM-4V-Flash 自动扫描生成。每张图含：主色调 | 风格 | 适用场景。",
+      "form": "",
+      "suggestion": "核心视觉资产，建议作为封面设计+AI出图场景的默认素材池",
+      "suggestion_action": "ship",
+      "rejected_reason": "",
+      "actionable_tip": "适合: 封面配色选型·AI出图风格参考 | 搭配: 配色速查手册 + Style Guide v2 | 时机: 设计封面/产品图前先扫此索引",
+      "confidence": "high",
+      "created": "2026-06-19"
+    }
+  }
+}

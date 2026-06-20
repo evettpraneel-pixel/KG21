@@ -1,0 +1,6 @@
+_tools/tessdata/
+_tools/__pycache__/
+.obsidian/
+*.pyc
+__pycache__/
+.env

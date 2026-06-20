@@ -1,0 +1,269 @@
+{
+  "_description": "操作日志。每次状态变更或文件挪动逆序写入。历史上限 200 条，超出后删除最旧记录。",
+  "_max_entries": 200,
+  "entries": [
+    {
+      "kind": "status",
+      "id": "10_KNOWLEDGE/产品与原料结合摄影",
+      "path": "10_KNOWLEDGE\\产品与原料结合摄影.md",
+      "old_path": "E:\\10 second-brain\\10_KNOWLEDGE\\产品与原料结合摄影.md",
+      "from": "reviewing",
+      "to": "shipped",
+      "by": "pipeline_board",
+      "ts": "2026-06-19T17:23:55",
+      "reverted": false
+    },
+    {
+      "kind": "status",
+      "id": "10_KNOWLEDGE/产品与原料结合摄影",
+      "path": "10_KNOWLEDGE\\产品与原料结合摄影.md",
+      "old_path": "E:\\10 second-brain\\10_KNOWLEDGE\\产品与原料结合摄影.md",
+      "from": "shipped",
+      "to": "shipped",
+      "by": "pipeline_board",
+      "ts": "2026-06-19T16:29:47",
+      "reverted": true
+    },
+    {
+      "kind": "status",
+      "id": "10_KNOWLEDGE/产品与原料结合摄影",
+      "path": "10_KNOWLEDGE\\产品与原料结合摄影.md",
+      "old_path": "E:\\10 second-brain\\10_KNOWLEDGE\\产品与原料结合摄影.md",
+      "from": "reviewing",
+      "to": "shipped",
+      "by": "pipeline_board",
+      "ts": "2026-06-19T16:29:42",
+      "reverted": true
+    },
+    {
+      "kind": "status",
+      "id": "10_KNOWLEDGE/GitHub六个AI工具",
+      "path": "10_KNOWLEDGE\\GitHub六个AI工具.md",
+      "old_path": "E:\\10 second-brain\\10_KNOWLEDGE\\GitHub六个AI工具.md",
+      "from": "reviewing",
+      "to": "shipped",
+      "by": "pipeline_board",
+      "ts": "2026-06-19T16:29:30",
+      "reverted": false
+    },
+    {
+      "kind": "status",
+      "id": "10_KNOWLEDGE/产品与原料结合摄影",
+      "path": "10_KNOWLEDGE\\产品与原料结合摄影.md",
+      "old_path": "E:\\10 second-brain\\10_KNOWLEDGE\\产品与原料结合摄影.md",
+      "from": "reviewing",
+      "to": "shipped",
+      "by": "pipeline_board",
+      "ts": "2026-06-19T15:58:57",
+      "reverted": false
+    },
+    {
+      "kind": "status",
+      "id": "10_KNOWLEDGE/VI设计清单",
+      "path": "10_KNOWLEDGE\\VI设计清单.md",
+      "old_path": "E:\\10 second-brain\\10_KNOWLEDGE\\VI设计清单.md",
+      "from": "reviewing",
+      "to": "shipped",
+      "by": "pipeline_board",
+      "ts": "2026-06-19T14:59:24",
+      "reverted": false
+    },
+    {
+      "kind": "status",
+      "id": "10_KNOWLEDGE/产品图撕纸艺术包装",
+      "path": "10_KNOWLEDGE\\产品图撕纸艺术包装.md",
+      "old_path": "E:\\10 second-brain\\10_KNOWLEDGE\\产品图撕纸艺术包装.md",
+      "from": "reviewing",
+      "to": "shipped",
+      "by": "pipeline_board",
+      "ts": "2026-06-19T01:28:29",
+      "reverted": false
+    },
+    {
+      "kind": "status",
+      "id": "10_KNOWLEDGE/排版八原则完整手册",
+      "path": "10_KNOWLEDGE\\排版八原则完整手册.md",
+      "old_path": "E:\\10 second-brain\\10_KNOWLEDGE\\排版八原则完整手册.md",
+      "from": "reviewing",
+      "to": "shipped",
+      "by": "pipeline_board",
+      "ts": "2026-06-19T00:56:38",
+      "reverted": false
+    },
+    {
+      "kind": "status",
+      "id": "10_KNOWLEDGE/八种产品海报设计套路",
+      "path": "10_KNOWLEDGE\\八种产品海报设计套路.md",
+      "old_path": "E:\\10 second-brain\\10_KNOWLEDGE\\八种产品海报设计套路.md",
+      "from": "reviewing",
+      "to": "shipped",
+      "by": "pipeline_board",
+      "ts": "2026-06-18T23:43:14",
+      "reverted": false
+    },
+    {
+      "kind": "status",
+      "id": "10_KNOWLEDGE/产品海报对比技巧",
+      "path": "10_KNOWLEDGE\\产品海报对比技巧.md",
+      "old_path": "E:\\10 second-brain\\10_KNOWLEDGE\\产品海报对比技巧.md",
+      "from": "reviewing",
+      "to": "rejected",
+      "by": "pipeline_board",
+      "ts": "2026-06-18T23:43:08",
+      "reverted": false
+    },
+    {
+      "kind": "status",
+      "id": "00_INBOX/_UNSORTED/capture_20260618_2332_3679",
+      "path": "00_INBOX\\_UNSORTED\\capture_20260618_2332_3679.md",
+      "old_path": "E:\\10 second-brain\\00_INBOX\\_UNSORTED\\capture_20260618_2332_3679.md",
+      "from": "scouted",
+      "to": "rejected",
+      "by": "pipeline_board",
+      "ts": "2026-06-18T23:42:16",
+      "reverted": false
+    },
+    {
+      "kind": "status",
+      "id": "00_INBOX/_UNSORTED/capture_20260618_2325_3409",
+      "path": "00_INBOX\\_UNSORTED\\capture_20260618_2325_3409.md",
+      "old_path": "E:\\10 second-brain\\00_INBOX\\_UNSORTED\\capture_20260618_2325_3409.md",
+      "from": "scouted",
+      "to": "rejected",
+      "by": "pipeline_board",
+      "ts": "2026-06-18T23:41:02",
+      "reverted": false
+    },
+    {
+      "kind": "status",
+      "id": "10_KNOWLEDGE/短视频前三秒黄金法则",
+      "path": "10_KNOWLEDGE\\短视频前三秒黄金法则.md",
+      "old_path": "E:\\10 second-brain\\10_KNOWLEDGE\\短视频前三秒黄金法则.md",
+      "from": "reviewing",
+      "to": "rejected",
+      "by": "pipeline_board",
+      "ts": "2026-06-18T22:48:18",
+      "reverted": false
+    },
+    {
+      "kind": "status",
+      "id": "10_KNOWLEDGE/直播间逼单话术SOP",
+      "path": "10_KNOWLEDGE\\直播间逼单话术SOP.md",
+      "old_path": "E:\\10 second-brain\\10_KNOWLEDGE\\直播间逼单话术SOP.md",
+      "from": "reviewing",
+      "to": "rejected",
+      "by": "pipeline_board",
+      "ts": "2026-06-18T22:48:01",
+      "reverted": false
+    },
+    {
+      "kind": "status",
+      "id": "30_RESOURCES/scout/配色方案素材集",
+      "path": "30_RESOURCES\\scout\\配色方案素材集.md",
+      "old_path": "E:\\10 second-brain\\30_RESOURCES\\scout\\配色方案素材集.md",
+      "from": "scouted",
+      "to": "rejected",
+      "by": "pipeline_board",
+      "ts": "2026-06-18T22:47:16",
+      "reverted": false
+    },
+    {
+      "kind": "status",
+      "id": "10_KNOWLEDGE/七大感染力配色方案",
+      "path": "10_KNOWLEDGE\\七大感染力配色方案.md",
+      "old_path": "E:\\10 second-brain\\10_KNOWLEDGE\\七大感染力配色方案.md",
+      "from": "reviewing",
+      "to": "rejected",
+      "by": "pipeline_board",
+      "ts": "2026-06-18T21:22:58",
+      "reverted": false
+    },
+    {
+      "kind": "status",
+      "id": "10_KNOWLEDGE/七大感染力配色方案速查手册",
+      "path": "10_KNOWLEDGE\\七大感染力配色方案速查手册.md",
+      "old_path": "E:\\10 second-brain\\10_KNOWLEDGE\\七大感染力配色方案速查手册.md",
+      "from": "reviewing",
+      "to": "shipped",
+      "by": "pipeline_board",
+      "ts": "2026-06-18T21:22:41",
+      "reverted": false
+    },
+    {
+      "kind": "status",
+      "id": "10_KNOWLEDGE/短视频前三秒黄金法则",
+      "path": "10_KNOWLEDGE\\短视频前三秒黄金法则.md",
+      "old_path": "E:\\10 second-brain\\10_KNOWLEDGE\\短视频前三秒黄金法则.md",
+      "from": "shipped",
+      "to": "reviewing",
+      "by": "pipeline_board",
+      "ts": "2026-06-18T17:30:49",
+      "reverted": false
+    },
+    {
+      "kind": "status",
+      "id": "10_KNOWLEDGE/短视频前三秒黄金法则",
+      "path": "10_KNOWLEDGE\\短视频前三秒黄金法则.md",
+      "old_path": "E:\\10 second-brain\\10_KNOWLEDGE\\短视频前三秒黄金法则.md",
+      "from": "reviewing",
+      "to": "shipped",
+      "by": "pipeline_board",
+      "ts": "2026-06-18T17:30:38",
+      "reverted": false
+    },
+    {
+      "kind": "status",
+      "id": "10_KNOWLEDGE/直播间逼单话术SOP",
+      "path": "10_KNOWLEDGE\\直播间逼单话术SOP.md",
+      "old_path": "E:\\10 second-brain\\10_KNOWLEDGE\\直播间逼单话术SOP.md",
+      "from": "shipped",
+      "to": "reviewing",
+      "by": "pipeline_board",
+      "ts": "2026-06-18T17:30:31",
+      "reverted": false
+    },
+    {
+      "kind": "status",
+      "id": "10_KNOWLEDGE/直播间逼单话术SOP",
+      "path": "10_KNOWLEDGE\\直播间逼单话术SOP.md",
+      "old_path": "E:\\10 second-brain\\10_KNOWLEDGE\\直播间逼单话术SOP.md",
+      "from": "reviewing",
+      "to": "shipped",
+      "by": "pipeline_board",
+      "ts": "2026-06-18T17:30:29",
+      "reverted": false
+    },
+    {
+      "kind": "status",
+      "id": "10_KNOWLEDGE/直播间逼单话术SOP",
+      "path": "10_KNOWLEDGE\\直播间逼单话术SOP.md",
+      "old_path": "E:\\10 second-brain\\10_KNOWLEDGE\\直播间逼单话术SOP.md",
+      "from": "reviewing",
+      "to": "approved",
+      "by": "pipeline_board",
+      "ts": "2026-06-18T17:12:11",
+      "reverted": true
+    },
+    {
+      "kind": "status",
+      "id": "10_KNOWLEDGE/直播间逼单话术SOP",
+      "path": "10_KNOWLEDGE\\直播间逼单话术SOP.md",
+      "old_path": "E:\\10 second-brain\\10_KNOWLEDGE\\直播间逼单话术SOP.md",
+      "from": "reviewing",
+      "to": "approved",
+      "by": "pipeline_board",
+      "ts": "2026-06-18T17:11:17",
+      "reverted": true
+    },
+    {
+      "kind": "status",
+      "id": "10_KNOWLEDGE/live-selling-逼单话术.md",
+      "path": "E:\\10 second-brain\\10_KNOWLEDGE\\live-selling-逼单话术.md",
+      "from": "reviewing",
+      "to": "shipped",
+      "by": "pipeline_board",
+      "ts": "2026-06-18T15:00:38",
+      "reverted": true
+    }
+  ]
+}
